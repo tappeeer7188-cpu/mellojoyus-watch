@@ -1,21 +1,21 @@
 {
- "month": "2026-12",
+ "month": "2027-01",
  "handles": [
   "mellojoy-1-per-person-ice-cream-mousse-cream-g-z079",
   "mellojoy-limit-1-per-person-mellojoy-baroque-heart-cake-mousse-cream-z082-1-no-returns-if-opened",
-  "mellojoy-limit-1-per-person-new-year-good-luck-series-dry-yogurt-texture-209g-229g-z097-no-returns-if-opened",
-  "mellojoy-mellojoy-mini-land-no-returns-if-opened-blind-box-a035"
+  "mellojoy-limit-1-per-person-rich-chocolate-ice-cream-mousse-cream-220g-230g-z079-5-no-returns-if-opened-副本",
+  "mellojoy-limit-1-per-person-swole-mouse-dry-yogurt-texture-220g-z084-1-副本"
  ],
  "stock": {
-  "mellojoy-1-per-person-ice-cream-mousse-cream-g-z079": false,
-  "mellojoy-limit-1-per-person-mellojoy-baroque-heart-cake-mousse-cream-z082-1-no-returns-if-opened": false,
-  "mellojoy-limit-1-per-person-new-year-good-luck-series-dry-yogurt-texture-209g-229g-z097-no-returns-if-opened": false,
-  "mellojoy-mellojoy-mini-land-no-returns-if-opened-blind-box-a035": false
+  "mellojoy-1-per-person-ice-cream-mousse-cream-g-z079": true,
+  "mellojoy-limit-1-per-person-mellojoy-baroque-heart-cake-mousse-cream-z082-1-no-returns-if-opened": true,
+  "mellojoy-limit-1-per-person-rich-chocolate-ice-cream-mousse-cream-220g-230g-z079-5-no-returns-if-opened-副本": false,
+  "mellojoy-limit-1-per-person-swole-mouse-dry-yogurt-texture-220g-z084-1-副本": true
  },
  "titles": {
   "mellojoy-1-per-person-ice-cream-mousse-cream-g-z079": "Mellojoy - 【Limit 1 per person 】Ice Cream【Mousse Cream】【220g-230g】【Z079】【 No returns if opened 】",
   "mellojoy-limit-1-per-person-mellojoy-baroque-heart-cake-mousse-cream-z082-1-no-returns-if-opened": "Mellojoy -【Limit 1 per person 】 Mellojoy Baroque Heart Cake- 【Mousse Cream 】【Z082-1】【228g】【 No returns if opened 】",
-  "mellojoy-limit-1-per-person-new-year-good-luck-series-dry-yogurt-texture-209g-229g-z097-no-returns-if-opened": "Mellojoy -【Limit 1 per person 】 New Year Good Luck Series【Dry Yogurt Texture】【209g~229g】【Z097】【 No returns if opened 】",
-  "mellojoy-mellojoy-mini-land-no-returns-if-opened-blind-box-a035": "Mellojoy -【Limit 2 pair per person 】 Mellojoy Mini Land【 Blind Box 】【 67g 】【A035】【 No returns if opened 】"
+  "mellojoy-limit-1-per-person-rich-chocolate-ice-cream-mousse-cream-220g-230g-z079-5-no-returns-if-opened-副本": "Mellojoy - 【Limit 1 per person 】Rich Chocolate Ice Cream【Mousse Cream】【220g-230g】【Z079-5】【 No returns if opened 】",
+  "mellojoy-limit-1-per-person-swole-mouse-dry-yogurt-texture-220g-z084-1-副本": "Mellojoy -【Limit 1 per person 】Butter  【 Mousse Cream Texture 】【206g】【Z002-1】【 No returns if opened 】"
  }
 }
